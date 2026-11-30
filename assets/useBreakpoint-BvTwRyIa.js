@@ -1,1 +1,0 @@
-import{u as r}from"./responsiveObserve-C1dnROJK.js";import{ah as u,i as t,at as a}from"./index-B0O4gbK_.js";function v(){const e=u({});let s=null;const n=r();return t(()=>{s=n.value.subscribe(o=>{e.value=o})}),a(()=>{n.value.unsubscribe(s)}),e}export{v as u};
