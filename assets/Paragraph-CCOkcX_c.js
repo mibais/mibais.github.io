@@ -1,1 +1,0 @@
-import{aw as a,f as n,b0 as m}from"./index-HqXNahdq.js";import{B as i,b as c}from"./Base-zQDnq7vp.js";const h=()=>m(c(),["component"]),r=(s,o)=>{let{slots:p,attrs:t}=o;const e=a(a(a({},s),{component:"div"}),t);return n(i,e,p)};r.displayName="ATypographyParagraph";r.inheritAttrs=!1;r.props=h();export{r as P};
