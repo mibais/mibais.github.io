@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action http://127.0.0.1:*; base-uri 'none'">
+  <title>米白云 · 通行密钥登录</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.6 system-ui,sans-serif }
+    body { display:grid; min-height:100svh; place-items:center; margin:0 }
+    main { width:min(88%,24rem); text-align:center }
+    small { color:#4587d7; font-weight:700 }
+    h1 { font-size:1.55rem; margin:12px 0 }
+    p { opacity:.78; margin:12px 0 24px }
+    button { font:inherit; border:none; border-radius:12px; padding:12px; width:100%; cursor:pointer; background:transparent; color:inherit }
+    #verify { background:#205cc8; color:white }
+    button:disabled { opacity:.55; cursor:default }
+  </style>
+</head>
+<body>
+  <main>
+    <small>米白云</small>
+    <h1>通行密钥登录</h1>
+    <p id="status" role="status">仅在你刚刚从这台设备的米白云客户端发起登录时继续。</p>
+    <button id="verify" disabled>使用通行密钥</button>
+    <button id="cancel" disabled>取消并返回</button>
+  </main>
+  <script src="./micloud-passkey.js"></script>
+</body>
+</html>
