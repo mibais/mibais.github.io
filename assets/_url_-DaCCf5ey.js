@@ -1,1 +1,0 @@
-import{d as a,i as o,j as s,o as t,a as n,b as c}from"./index-DdF_A2vK.js";const l={class:"h-full"},r=["src"],m=a({name:"iframe-page",__name:"[url]",props:{url:{}},setup(e){return o(()=>{console.log("mounted")}),s(()=>{console.log("activated")}),(i,d)=>(t(),n("div",l,[c("iframe",{id:"iframePage",class:"size-full",src:e.url},null,8,r)]))}});export{m as default};

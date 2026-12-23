@@ -1,0 +1,1 @@
+import{Q as s,W as h,v as l}from"./index-D622F_Ji.js";function n(o,u,r){const e=s(),a=h();l(()=>e.fullPath,()=>{if(e.name!==o||e.query.tool!==u)return;r();const t={...e.query};delete t.tool,a.replace({path:e.path,hash:e.hash,query:t})},{immediate:!0,flush:"post"})}export{n as u};

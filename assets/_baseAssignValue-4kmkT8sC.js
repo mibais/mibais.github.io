@@ -1,0 +1,1 @@
+import{ct as o,dB as i,dC as s}from"./index-D622F_Ji.js";var b="[object Symbol]";function c(e){return typeof e=="symbol"||o(e)&&i(e)==b}var a=(function(){try{var e=s(Object,"defineProperty");return e({},"",{}),e}catch{}})();function f(e,t,r){t=="__proto__"&&a?a(e,t,{configurable:!0,enumerable:!0,value:r,writable:!0}):e[t]=r}export{f as b,a as d,c as i};
