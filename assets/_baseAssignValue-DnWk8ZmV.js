@@ -1,0 +1,1 @@
+import{cs as o,dB as s,dC as i}from"./index-CnQga8CS.js";var b="[object Symbol]";function c(e){return typeof e=="symbol"||o(e)&&s(e)==b}var a=(function(){try{var e=i(Object,"defineProperty");return e({},"",{}),e}catch{}})();function f(e,r,t){r=="__proto__"&&a?a(e,r,{configurable:!0,enumerable:!0,value:t,writable:!0}):e[r]=t}export{f as b,a as d,c as i};
