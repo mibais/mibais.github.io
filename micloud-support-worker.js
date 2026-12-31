@@ -13,7 +13,7 @@ self.addEventListener('push', event => {
   const body = test ? '测试通知 · ' + (preview || '这台设备可以接收客服提醒。')
     : due ? '跟进到期，点击查看会话。' : preview || '有新消息需要人工回复。';
   event.waitUntil(self.registration.showNotification(title, {
-    body, tag: test ? 'support-test' : (due ? 'followup-' : 'support-') + id,
+    body, tag: test ? 'support-test' : (due ? 'followup-' : 'support-') + id, renotify: !test && !due,
     icon: '/apple-touch-icon.png', badge: '/favicon.png', data: { id }
   }));
 });
