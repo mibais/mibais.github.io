@@ -4,20 +4,20 @@
   "short_name": "米白云客服",
   "lang": "zh-CN",
   "start_url": "/admin/support",
-  "scope": "/admin/support",
+  "scope": "/",
   "display": "standalone",
-  "theme_color": "#1d1e21",
-  "background_color": "#1d1e21",
+  "theme_color": "#f6f6f7",
+  "background_color": "#f6f6f7",
   "icons": [
     {
-      "src": "/favicon.png",
-      "sizes": "128x128",
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "/micloud-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }

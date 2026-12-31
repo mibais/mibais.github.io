@@ -1,4 +1,4 @@
-// Only renders a generic notification. No message bodies or customer data are cached.
+// Panel sends only the detail allowed for this device. Never persist text in notification data.
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
 self.addEventListener('push', event => {
@@ -7,9 +7,14 @@ self.addEventListener('push', event => {
   const id = Number.isSafeInteger(payload.conversation) && payload.conversation > 0 ? payload.conversation : 0;
   const test = payload.test === true;
   const due = !test && id > 0 && payload.followup === true;
-  event.waitUntil(self.registration.showNotification(test ? '米白云 · 测试通知' : due ? '米白云 · 跟进到期' : '米白云 · 需要人工回复', {
-    body: test ? '这台设备可以接收客服提醒。' : due ? '已到约定的跟进时间，点击查看会话。' : '有咨询等待处理，点击查看会话。',
-    tag: test ? 'support-test' : (due ? 'followup-' : 'support-') + id, icon: '/favicon.png', badge: '/favicon.png', data: { id }
+  const name = typeof payload.username === 'string' ? payload.username : '';
+  const preview = typeof payload.preview === 'string' ? payload.preview : '';
+  const title = name || '米白云客服';
+  const body = test ? '测试通知 · ' + (preview || '这台设备可以接收客服提醒。')
+    : due ? '跟进到期，点击查看会话。' : preview || '有新消息需要人工回复。';
+  event.waitUntil(self.registration.showNotification(title, {
+    body, tag: test ? 'support-test' : (due ? 'followup-' : 'support-') + id,
+    icon: '/apple-touch-icon.png', badge: '/favicon.png', data: { id }
   }));
 });
 // Vue Router 站内切换后，WindowClient.url 仍可能是最初打开的首页。
