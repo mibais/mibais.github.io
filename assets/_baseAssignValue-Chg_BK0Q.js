@@ -1,0 +1,1 @@
+import{c8 as o,d7 as i,d8 as s}from"./index-D7lIb1mi.js";var b="[object Symbol]";function c(e){return typeof e=="symbol"||o(e)&&i(e)==b}var a=(function(){try{var e=s(Object,"defineProperty");return e({},"",{}),e}catch{}})();function f(e,r,t){r=="__proto__"&&a?a(e,r,{configurable:!0,enumerable:!0,value:t,writable:!0}):e[r]=t}export{f as b,a as d,c as i};
