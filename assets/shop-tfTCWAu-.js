@@ -1,0 +1,1 @@
+import{v as o,z as r}from"./index-YRwXRgme.js";import{d as t,X as s,Y as a}from"./vue-runtime-C-IE2ABA.js";import"./i18n-runtime-X5k0Oj1n.js";const n={"aria-busy":"true"},d=t({name:"shop",__name:"index",setup(u){const e=o();return r().replace({name:"order",query:e.query,hash:e.hash}),(c,m)=>(s(),a("div",n))}});export{d as default};

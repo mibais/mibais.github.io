@@ -1,1 +1,0 @@
-import{_ as o}from"./exception-base.vue_vue_type_script_setup_true_lang-fGU59Sfz.js";import{d as t,X as n,a3 as a}from"./vue-runtime-C-IE2ABA.js";import"./index-Cwe7VkIh.js";import"./i18n-runtime-X5k0Oj1n.js";const f=t({name:"404",__name:"index",setup(p){return(r,_)=>{const e=o;return n(),a(e,{type:"404"})}}});export{f as default};

@@ -1,1 +1,0 @@
-import{v as s,z as h}from"./index-Cwe7VkIh.js";import{w as l}from"./vue-runtime-C-IE2ABA.js";function m(o,r,u){const e=s(),a=h();l(()=>e.fullPath,()=>{if(e.name!==o||e.query.tool!==r)return;u();const t={...e.query};delete t.tool,a.replace({path:e.path,hash:e.hash,query:t})},{immediate:!0,flush:"post"})}export{m as u};
