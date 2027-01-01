@@ -1,1 +1,0 @@
-import{d as a,P as o,W as t,o as s,a as r}from"./index-Dg2KH35h.js";const n={"aria-busy":"true"},i=a({name:"download",__name:"index",setup(u){const e=o();return t().replace({name:"tutorial",query:e.query,hash:e.hash}),(c,_)=>(s(),r("div",n))}});export{i as default};
