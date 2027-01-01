@@ -1,1 +1,0 @@
-import{d as o,P as a,W as s,o as r,a as t}from"./index-BjsztDMC.js";const n={"aria-busy":"true"},d=o({name:"shop",__name:"index",setup(u){const e=a();return s().replace({name:"order",query:e.query,hash:e.hash}),(c,_)=>(r(),t("div",n))}});export{d as default};
