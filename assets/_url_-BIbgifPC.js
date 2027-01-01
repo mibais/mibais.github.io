@@ -1,0 +1,1 @@
+import{d as a,f as o,V as s,X as t,Y as n,Z as c}from"./vue-runtime-C-IE2ABA.js";const l={class:"h-full"},r=["src"],m=a({name:"iframe-page",__name:"[url]",props:{url:{}},setup(e){return o(()=>{console.log("mounted")}),s(()=>{console.log("activated")}),(i,d)=>(t(),n("div",l,[c("iframe",{id:"iframePage",class:"size-full",src:e.url},null,8,r)]))}});export{m as default};
