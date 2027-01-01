@@ -1,0 +1,1 @@
+import{V as i}from"./index-BV7249s3.js";import{d as r}from"./platform-BJu7TBCs.js";function n(t){return i({url:"/bought/activity",params:{subscriptionId:t}})}function u(t){const o=r(),s=o==="Windows"&&!/Windows/i.test(navigator.userAgent)?"other":o;return i({url:"/bought/visit",method:"post",params:{step:t,device:s}})}export{n as a,u as v};
