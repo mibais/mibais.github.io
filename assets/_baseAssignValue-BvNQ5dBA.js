@@ -1,0 +1,1 @@
+import{b1 as o,b_ as b,b$ as i}from"./index-B4NIpFAZ.js";var s="[object Symbol]";function f(e){return typeof e=="symbol"||o(e)&&b(e)==s}var a=(function(){try{var e=i(Object,"defineProperty");return e({},"",{}),e}catch{}})();function u(e,r,t){r=="__proto__"&&a?a(e,r,{configurable:!0,enumerable:!0,value:t,writable:!0}):e[r]=t}export{u as b,a as d,f as i};
