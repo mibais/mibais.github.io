@@ -1,0 +1,1 @@
+import{_ as o}from"./exception-base.vue_vue_type_script_setup_true_lang-DNNeT55m.js";import{d as t,X as n,a3 as a}from"./vue-runtime-C-IE2ABA.js";import"./index-CKiB6Lbs.js";import"./i18n-runtime-X5k0Oj1n.js";const f=t({name:"500",__name:"index",setup(p){return(r,_)=>{const e=o;return n(),a(e,{type:"500"})}}});export{f as default};

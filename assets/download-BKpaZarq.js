@@ -1,1 +1,0 @@
-import{v as o,C as t}from"./index-B4NIpFAZ.js";import{d as a,X as r,Y as s}from"./vue-runtime-C-IE2ABA.js";import"./i18n-runtime-X5k0Oj1n.js";const n={"aria-busy":"true"},d=a({name:"download",__name:"index",setup(u){const e=o();return t().replace({name:"tutorial",query:e.query,hash:e.hash}),(c,i)=>(r(),s("div",n))}});export{d as default};
